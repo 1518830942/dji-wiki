@@ -24,20 +24,20 @@ class WikiCheckTests(unittest.TestCase):
             wiki = root / "wiki"
             wiki.mkdir()
             (wiki / "index.md").write_text(
-                "- [[Home]] - Entry point\n- [[Topics/Control Theory]] - Topic page\n",
+                "- [[Home]] - 入口\n- [[Topics/Control Theory]] - 主题页\n",
                 encoding="utf-8",
             )
             (wiki / "log.md").write_text(
-                "## [2026-04-25] ingest | Initial source\n\nCreated seed pages.\n",
+                "## [2026-04-25] ingest | 初始来源\n\n创建种子页面。\n",
                 encoding="utf-8",
             )
             (wiki / "Home.md").write_text(
-                "See [[Topics/Control Theory]].\n",
+                "参见 [[Topics/Control Theory]]。\n",
                 encoding="utf-8",
             )
             (wiki / "Topics").mkdir()
             (wiki / "Topics" / "Control Theory.md").write_text(
-                "Linked from [[Home]].\n",
+                "从 [[Home]] 链接。\n",
                 encoding="utf-8",
             )
 
@@ -52,16 +52,16 @@ class WikiCheckTests(unittest.TestCase):
             root = Path(tmp)
             wiki = root / "wiki"
             wiki.mkdir()
-            (wiki / "index.md").write_text("- [[Home]] - Entry point\n", encoding="utf-8")
+            (wiki / "index.md").write_text("- [[Home]] - 入口\n", encoding="utf-8")
             (wiki / "log.md").write_text(
-                "## [2026-04-25] query | Broken link check\n",
+                "## [2026-04-25] query | 断链检查\n",
                 encoding="utf-8",
             )
-            (wiki / "Home.md").write_text("See [[Missing Page]].\n", encoding="utf-8")
+            (wiki / "Home.md").write_text("参见 [[Missing Page]]。\n", encoding="utf-8")
 
             errors = wiki_check.validate(root)
 
-        self.assertIn("wiki/Home.md links to missing page [[Missing Page]]", errors)
+        self.assertIn("wiki/Home.md 链接到不存在的页面 [[Missing Page]]", errors)
 
     def test_reports_pages_missing_from_index(self):
         wiki_check = load_module()
@@ -70,17 +70,17 @@ class WikiCheckTests(unittest.TestCase):
             root = Path(tmp)
             wiki = root / "wiki"
             wiki.mkdir()
-            (wiki / "index.md").write_text("- [[Home]] - Entry point\n", encoding="utf-8")
+            (wiki / "index.md").write_text("- [[Home]] - 入口\n", encoding="utf-8")
             (wiki / "log.md").write_text(
-                "## [2026-04-25] lint | Index check\n",
+                "## [2026-04-25] lint | 索引检查\n",
                 encoding="utf-8",
             )
-            (wiki / "Home.md").write_text("Known page.\n", encoding="utf-8")
-            (wiki / "Orphan.md").write_text("Not indexed.\n", encoding="utf-8")
+            (wiki / "Home.md").write_text("已知页面。\n", encoding="utf-8")
+            (wiki / "Orphan.md").write_text("未编入索引。\n", encoding="utf-8")
 
             errors = wiki_check.validate(root)
 
-        self.assertIn("wiki/Orphan.md is not listed in wiki/index.md", errors)
+        self.assertIn("wiki/Orphan.md 未列入 wiki/index.md", errors)
 
     def test_reports_invalid_log_entry_headings(self):
         wiki_check = load_module()
@@ -89,14 +89,14 @@ class WikiCheckTests(unittest.TestCase):
             root = Path(tmp)
             wiki = root / "wiki"
             wiki.mkdir()
-            (wiki / "index.md").write_text("- [[Home]] - Entry point\n", encoding="utf-8")
-            (wiki / "log.md").write_text("## initial import\n", encoding="utf-8")
-            (wiki / "Home.md").write_text("Known page.\n", encoding="utf-8")
+            (wiki / "index.md").write_text("- [[Home]] - 入口\n", encoding="utf-8")
+            (wiki / "log.md").write_text("## 初始导入\n", encoding="utf-8")
+            (wiki / "Home.md").write_text("已知页面。\n", encoding="utf-8")
 
             errors = wiki_check.validate(root)
 
         self.assertIn(
-            "wiki/log.md heading must match: ## [YYYY-MM-DD] type | Title", errors
+            "wiki/log.md 标题必须匹配格式：## [YYYY-MM-DD] type | Title", errors
         )
 
 

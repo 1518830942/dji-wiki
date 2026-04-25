@@ -7,17 +7,15 @@ sources:
   - llm-wiki.md
 ---
 
-# Query
+# Query 工作流
 
-Use this workflow when answering questions from the wiki.
+从 wiki 回答问题时使用本工作流。
 
-1. Read `wiki/index.md` first.
-2. Open the pages most relevant to the question.
-3. Synthesize the answer from wiki pages and cite the pages used.
-4. If the answer is likely to be useful again, update or create a durable wiki
-   page for it.
-5. If pages changed, update `wiki/index.md`, append to `wiki/log.md`, and run
-   `python3 scripts/wiki_check.py`.
+1. 先阅读 `wiki/index.md`。
+2. 打开与问题最相关的页面。
+3. 从 wiki 页面综合答案，并引用使用过的页面。
+4. 如果答案未来可能继续有用，则更新或创建一个持久 wiki 页面。
+5. 如果页面发生变化，更新 `wiki/index.md`，追加 `wiki/log.md`，并运行
+   `python3 scripts/wiki_check.py`。
 
-Durable query results are part of [[Concepts/Persistent Synthesis]].
-
+持久化的查询结果属于 [[Concepts/Persistent Synthesis|持久综合]]。

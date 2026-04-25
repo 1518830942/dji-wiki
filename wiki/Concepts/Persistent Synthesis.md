@@ -7,21 +7,18 @@ sources:
   - llm-wiki.md
 ---
 
-# Persistent Synthesis
+# 持久综合
 
-Persistent synthesis means useful understanding is written back into the wiki
-instead of disappearing into chat history. A source ingest, comparison, or answer
-can become a durable page that future work starts from.
+持久综合指把有用理解写回 wiki，而不是让它消失在聊天上下文中。一次来源 ingest、
+一次对比或一次回答，都可以成为未来继续使用的持久页面。
 
-This is the main difference between the [[Concepts/LLM Wiki]] pattern and a
-basic retrieval workflow. Retrieval finds relevant fragments at query time.
-Persistent synthesis integrates the fragments once, records the connections, and
-keeps the result current as new sources arrive.
+这是 [[Concepts/LLM Wiki|LLM Wiki]] 模式和基础检索工作流的主要区别。检索在
+查询时找到相关片段；持久综合则把片段整合一次，记录关系，并随着新来源进入而
+持续更新。
 
-Healthy persistent synthesis should:
+健康的持久综合应该：
 
-- Make cross-references explicit.
-- Flag contradictions rather than hiding them.
-- Preserve source traceability.
-- Turn durable answers into pages when they will be useful again.
-
+- 明确交叉引用。
+- 标出矛盾，而不是抹平矛盾。
+- 保持来源可追溯。
+- 当答案未来会继续有用时，把它转化为页面。

@@ -7,23 +7,22 @@ sources:
   - llm-wiki.md
 ---
 
-# Lint
+# Lint 工作流
 
-Use this workflow to keep the [[Concepts/LLM Wiki]] healthy.
+使用本工作流保持 [[Concepts/LLM Wiki|LLM Wiki]] 健康。
 
-First run:
+先运行：
 
 ```bash
 python3 scripts/wiki_check.py
 ```
 
-Then inspect for qualitative issues:
+然后检查脚本无法证明的定性问题：
 
-- Pages with important uncited claims.
-- Concepts mentioned repeatedly but lacking their own page.
-- Contradictions between older and newer pages.
-- Pages that should link to each other but do not.
-- Source summaries that never propagated into synthesis pages.
+- 重要主张缺少来源支撑的页面。
+- 反复出现但尚未拥有独立页面的概念。
+- 新旧页面之间的矛盾。
+- 应互相链接但尚未链接的页面。
+- 来源摘要没有传播到综合页面。
 
-Record lint passes and important findings in `wiki/log.md`.
-
+将 lint 通过记录和重要发现写入 `wiki/log.md`。

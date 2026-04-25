@@ -15,36 +15,34 @@ sources:
   - raw/Pilot 功能集-通过 JSBridge 获取日志.md
 ---
 
-# Pilot Feature Sets
+# Pilot 功能集
 
-Pilot feature sets describe how a third-party cloud works with DJI Pilot 2
-through Webview, JSBridge, HTTPS, MQTT, WebSocket, and object storage.
+Pilot 功能集描述第三方云如何通过 Webview、JSBridge、HTTPS、MQTT、
+WebSocket 和对象存储与 DJI Pilot 2 协作。
 
-## Cloud Access Flow
+## 上云流程
 
-Pilot cloud access starts with a DJI developer Cloud API application and
-license credentials. The H5 page verifies the license through JSBridge, handles
-token state, loads required modules, connects MQTT, and sets workspace/platform
-information. Workspace setup is a prerequisite for several shared features.
+Pilot 上云从 DJI 开发者 Cloud API 应用和 License 凭证开始。H5 页面通过
+JSBridge 校验 License，处理 Token 状态，加载所需模块，连接 MQTT，并设置
+工作空间和平台信息。工作空间设置是多个共享功能的前置条件。
 
-## Feature Map
+## 功能地图
 
-| Feature | Main integration pattern |
+| 功能 | 主要集成模式 |
 | --- | --- |
-| Map elements | Workspace-scoped point/line/polygon and observation sync between Pilot and web clients; WGS84 coordinates may need map-provider conversion. |
-| Situational awareness | Device topology and location sharing in a workspace, pushed to Pilot maps. |
-| Media management | Aircraft media is downloaded to controller or dock storage, then uploaded to third-party object storage with fast-upload and temporary credential flows. |
-| Live streaming | Video from aircraft payloads or docks is forwarded through Pilot 2 or Dock to third-party streaming infrastructure. Supported source docs mention Agora, RTMP, RTSP, GB28181, and WebRTC/WHIP context. |
-| Wayline management | Cloud wayline list/download/upload, duplicate-name checks, upload result callbacks, and favorites. Editing a cloud-downloaded wayline locally creates a new local wayline that should be renamed before upload. |
-| Command flight and remote control | Cloud-side remote control requires controller authorization. DRC uses MQTT topics and can include flight control, payload control, flyto, and one-key takeoff. |
-| Third-party app launch | Pilot Webview can launch an Android app through a URL scheme. |
-| Log export | JSBridge can provide log paths and encryption-key control so logs can be uploaded and decrypted for diagnosis. |
+| 地图元素 | 以工作空间为范围同步点、线、面和观测点，覆盖 Pilot 与 Web 客户端；WGS84 坐标可能需要做地图服务商坐标转换。 |
+| 态势感知 | 在工作空间内共享设备拓扑和位置信息，并推送到 Pilot 地图。 |
+| 媒体管理 | 飞行器媒体下载到遥控器或机场存储后，通过快速上传和临时凭证流程上传到第三方对象存储。 |
+| 直播功能 | 飞行器负载或机场视频经 Pilot 2 或 Dock 转发到第三方直播基础设施。来源文档提到 Agora、RTMP、RTSP、GB28181 和 WebRTC/WHIP 语境。 |
+| 航线管理 | 云端航线列表、下载、上传、重名检查、上传结果回调和收藏。编辑从云端下载的航线会生成新的本地航线，上传前应重命名。 |
+| 指令飞行和远程控制 | 云端远程控制需要遥控器授权。DRC 使用 MQTT Topic，可包含飞行控制、负载控制、flyto 和一键起飞。 |
+| 打开第三方 App | Pilot Webview 可通过 URL Scheme 打开 Android 第三方 App。 |
+| 日志导出 | JSBridge 可提供日志路径和加密密钥控制，使日志能够上传并解密用于诊断。 |
 
-## Implementation Dependencies
+## 实现依赖
 
-- Feature modules usually require JSBridge module loading.
-- Many Pilot-side features require `workspaceId`.
-- WebSocket is used for push or refresh notifications in collaborative features.
-- Object storage is required for media and wayline transfer flows.
-- Safety-sensitive remote control should be designed with [[Concepts/Flight Safety Requirements]] in mind.
-
+- 功能模块通常需要通过 JSBridge 加载。
+- 多个 Pilot 侧功能需要 `workspaceId`。
+- WebSocket 用于协同功能中的推送或刷新通知。
+- 媒体和航线传输流程需要对象存储。
+- 安全敏感的远程控制应结合 [[Concepts/Flight Safety Requirements|飞行安全要求]] 设计。

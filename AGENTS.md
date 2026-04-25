@@ -1,37 +1,37 @@
-# LLM Wiki Operating Instructions
+# LLM Wiki 操作说明
 
-These instructions govern this repository. Follow them when creating or editing
-files under this directory.
+这些说明适用于本仓库。创建或编辑本目录下文件时必须遵守。
 
-## Purpose
+## 语言约定
 
-Maintain a persistent, compounding markdown wiki from curated source documents.
-The LLM owns the generated wiki layer and must keep it navigable, cross-linked,
-and consistent. Raw sources are evidence and must not be rewritten during wiki
-maintenance.
+除原始资料、代码标识符、产品名、协议名、路径和外部引用外，本仓库的维护性
+文档、生成 wiki、索引、日志、工具提示和测试样例都应使用中文。新增 ingest、
+query 和 lint 记录也应使用中文表达。
 
-## Directory Contract
+## 目的
 
-- `raw/`: immutable source documents, clipped articles, transcripts, PDFs, data,
-  and downloaded assets. Add new files here, but do not edit existing source
-  content except to fix storage or encoding problems explicitly requested by the
-  user.
-- `wiki/`: generated markdown knowledge base. The agent may create and update
-  these pages.
-- `wiki/index.md`: content-oriented catalog of every wiki page except
-  `index.md` and `log.md`. Update it whenever pages are added, removed, or
-  materially changed.
-- `wiki/log.md`: append-only chronological history. Every ingest, query filed
-  back into the wiki, and lint pass gets a new `## [YYYY-MM-DD] type | Title`
-  entry.
-- `scripts/`: local tools that support wiki maintenance.
-- `tests/`: automated tests for local tools.
+从精选来源文档中维护一个持久、可复利的 Markdown wiki。LLM 拥有生成 wiki
+层，必须保持其可导航、交叉链接完整且前后一致。原始来源是证据，维护 wiki
+时不得改写。
 
-## Page Conventions
+## 目录约定
 
-Use Obsidian-compatible markdown.
+- `raw/`：不可变来源文档、剪藏文章、转录文本、PDF、数据和下载资产。可以向
+  此目录添加新文件，但不得编辑已有来源内容，除非用户明确要求修复存储或编码
+  问题。
+- `wiki/`：生成的 Markdown 知识库。代理可以创建和更新这些页面。
+- `wiki/index.md`：除 `index.md` 和 `log.md` 以外所有 wiki 页面的内容目录。
+  页面新增、删除或发生实质变化时必须更新。
+- `wiki/log.md`：追加式时间历史。每次 ingest、写回 wiki 的 query 和 lint
+  都要新增一条 `## [YYYY-MM-DD] type | Title` 记录。
+- `scripts/`：支持 wiki 维护的本地工具。
+- `tests/`：本地工具的自动化测试。
 
-Every normal wiki page should include YAML frontmatter:
+## 页面约定
+
+使用 Obsidian 兼容 Markdown。
+
+每个普通 wiki 页面都应包含 YAML frontmatter：
 
 ```yaml
 ---
@@ -44,36 +44,32 @@ sources:
 ---
 ```
 
-Use `[[Page Name]]` or `[[Folder/Page Name]]` for internal links. Prefer links
-to existing pages, and create a page when a recurring concept, entity, source,
-or workflow becomes important enough to track independently.
+内部链接使用 `[[Page Name]]` 或 `[[Folder/Page Name]]`。优先链接到已有页面；
+当某个反复出现的概念、实体、来源或工作流重要到值得独立追踪时，创建新页面。
 
-Keep claims traceable. When a statement depends on a source, mention the source
-page or source file. If sources disagree, keep the contradiction visible instead
-of smoothing it away.
+保持主张可追溯。某个陈述依赖来源时，应提到来源页或来源文件。若来源之间存在
+分歧，保留矛盾，不要抹平。
 
-## Ingest Workflow
+## Ingest 工作流
 
-1. Read `wiki/index.md` and recent entries in `wiki/log.md`.
-2. Read the new source from `raw/` or another user-specified source path.
-3. Create or update a source summary page under `wiki/Sources/`.
-4. Update relevant concept, entity, workflow, or synthesis pages.
-5. Add missing cross-links and make sure new pages appear in `wiki/index.md`.
-6. Append a log entry to `wiki/log.md`.
-7. Run `python3 scripts/wiki_check.py`.
+1. 阅读 `wiki/index.md` 和 `wiki/log.md` 的近期记录。
+2. 阅读 `raw/` 中的新来源，或用户指定的其他来源路径。
+3. 在 `wiki/Sources/` 下创建或更新来源摘要页。
+4. 更新相关概念、实体、工作流或综合页面。
+5. 补充缺失的交叉链接，并确认新页面出现在 `wiki/index.md`。
+6. 向 `wiki/log.md` 追加记录。
+7. 运行 `python3 scripts/wiki_check.py`。
 
-## Query Workflow
+## Query 工作流
 
-1. Read `wiki/index.md`.
-2. Open the most relevant pages and source summaries.
-3. Answer from the wiki with explicit page references.
-4. If the answer creates durable synthesis, file it as a new or updated wiki
-   page, then update `wiki/index.md` and `wiki/log.md`.
+1. 阅读 `wiki/index.md`。
+2. 打开最相关的页面和来源摘要。
+3. 基于 wiki 回答，并明确引用页面。
+4. 如果答案形成了可长期复用的综合结论，将其写入新页面或更新既有页面，然后
+   更新 `wiki/index.md` 和 `wiki/log.md`。
 
-## Lint Workflow
+## Lint 工作流
 
-Run `python3 scripts/wiki_check.py` first. Then inspect for issues the script
-cannot prove: stale claims, weak source coverage, missing concept pages,
-orphaned topics, and contradictions between pages. File useful findings in
-`wiki/log.md`.
-
+先运行 `python3 scripts/wiki_check.py`。然后检查脚本无法证明的问题：过时主张、
+来源覆盖薄弱、缺失概念页、孤立主题，以及页面之间的矛盾。将有用发现写入
+`wiki/log.md`。

@@ -9,20 +9,16 @@ sources:
 
 # LLM Wiki
 
-An LLM wiki is a generated markdown knowledge base that sits between raw sources
-and day-to-day questions. Instead of retrieving raw chunks from scratch for every
-question, the LLM maintains durable pages, links, summaries, and synthesis.
+LLM Wiki 是位于原始资料和日常问答之间的、由 LLM 维护的 Markdown 知识库。
+它不是每次回答问题都从零检索原始片段，而是由 LLM 持续维护页面、链接、摘要
+和综合结论。
 
-The pattern has three layers:
+这个模式有三层：
 
-- Raw sources remain immutable evidence.
-- The wiki contains maintained summaries, concepts, entities, comparisons, and
-  synthesis.
-- The schema, implemented here as `AGENTS.md`, tells the agent how to maintain
-  the system.
+- 原始资料保持为不可变证据。
+- Wiki 保存维护后的摘要、概念、实体、对比和综合。
+- 本仓库用 `AGENTS.md` 表达维护规则，告诉代理如何维护系统。
 
-The important operating principle is that the LLM does the bookkeeping:
-summarizing sources, updating related pages, adding cross-links, preserving
-contradictions, and keeping the index and log current. See
-[[Concepts/Persistent Synthesis]] for why this differs from ordinary RAG.
-
+重要原则是让 LLM 承担知识库 bookkeeping：总结来源、更新相关页面、增加交叉
+链接、保留矛盾，并保持索引和日志最新。它与普通 RAG 的区别见
+[[Concepts/Persistent Synthesis|持久综合]]。

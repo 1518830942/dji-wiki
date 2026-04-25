@@ -25,64 +25,96 @@ source_paths:
   - raw/Pilot 功能集-直播功能.md
   - raw/Pilot 功能集-航线管理.md
   - raw/Pilot 功能集-通过 JSBridge 获取日志.md
+  - raw/机场功能集-AI 目标识别.md
+  - raw/机场功能集-HMS 功能.md
+  - raw/机场功能集-固件升级.md
+  - raw/机场功能集-媒体管理.md
+  - raw/机场功能集-指令飞行和远程控制.md
+  - raw/机场功能集-机场上云.md
+  - raw/机场功能集-直播功能.md
+  - raw/机场功能集-自定义飞行区.md
+  - raw/机场功能集-航线管理.md
+  - raw/机场功能集-蛙跳任务.md
+  - raw/机场功能集-设备管理.md
+  - raw/机场功能集-远程日志.md
+  - raw/机场功能集-远程调试.md
+  - raw/调试途径-MQTT调试工具.md
+  - raw/调试途径-Pilot Webview调试.md
+  - raw/调试途径-Pilot日志导出.md
 ---
 
-# DJI Cloud API Source Pack
+# DJI Cloud API 来源包
 
-This source pack summarizes the DJI Cloud API markdown documents placed under
-`raw/` on 2026-04-25. The documents cover the product model, architecture,
-protocols, supported devices, safety requirements, release notes, and DJI Pilot 2
-feature sets.
+本来源包汇总 2026-04-25 放入 `raw/` 的 DJI Cloud API Markdown 文档。这些
+文档覆盖产品模型、架构、协议、支持设备、安全要求、版本发布记录、DJI Pilot 2
+功能集、DJI Dock 功能集和调试途径。
 
-## Durable Takeaways
+## 长期要点
 
-- [[Concepts/DJI Cloud API]] is meant to reduce the need for custom MSDK app
-  development when the core goal is connecting DJI enterprise devices to a third
-  party cloud.
-- [[Concepts/DJI Cloud API Architecture]] uses gateway devices: aircraft do not
-  connect directly to the third-party cloud. DJI Pilot 2 or DJI Dock connects on
-  behalf of aircraft and payloads.
-- [[Concepts/DJI Cloud API Protocols]] splits responsibilities across HTTPS,
-  MQTT, WebSocket, and JSBridge.
-- [[Concepts/DJI Cloud API Thing Model]] abstracts hardware capabilities into
-  properties, services, and events.
-- [[Concepts/Pilot Feature Sets]] groups Pilot-side features such as cloud
-  access, situational awareness, map elements, live streaming, media management,
-  wayline management, command flight, third-party app launch, and log export.
-- [[Concepts/Flight Safety Requirements]] should be treated as mandatory design
-  input for production cloud integrations, not as optional documentation.
-- [[Concepts/DJI Cloud API Release History]] records that DJI's Cloud API Demo
-  projects were announced as end-of-maintenance on 2025-04-10 and that late-2025
-  releases added DJI Dock 3 and Matrice 400 related capabilities.
+- [[Concepts/DJI Cloud API|DJI Cloud API]] 旨在降低为 DJI 行业设备接入第三方云
+  而从零开发 MSDK App 的需求。
+- [[Concepts/DJI Cloud API Architecture|DJI Cloud API 架构]] 使用网关设备：
+  飞行器不直接连接第三方云，而是由 DJI Pilot 2 或 DJI Dock 代表飞行器和负载连接。
+- [[Concepts/DJI Cloud API Protocols|DJI Cloud API 协议]] 将职责拆分到 HTTPS、
+  MQTT、WebSocket 和 JSBridge。
+- [[Concepts/DJI Cloud API Thing Model|DJI Cloud API 物模型]] 将硬件能力抽象为
+  属性、服务和事件。
+- [[Concepts/Pilot Feature Sets|Pilot 功能集]] 汇总 Pilot 侧能力，例如上云、
+  态势感知、地图元素、直播、媒体管理、航线管理、指令飞行、打开第三方 App 和日志导出。
+- [[Concepts/Dock Feature Sets|机场功能集]] 汇总 Dock 侧能力，例如机场上云、
+  设备管理、航线任务、DRC、媒体上传、直播、AI 目标识别、HMS、固件升级、远程日志、
+  远程调试、自定义飞行区和蛙跳任务。
+- [[Concepts/DJI Cloud API Debugging|DJI Cloud API 调试]] 汇总 MQTTX、Pilot
+  Webview 调试、vConsole 和日志导出等排障入口。
+- [[Concepts/Flight Safety Requirements|飞行安全要求]] 应被视为生产级云端集成的
+  必要设计输入，而不是可选文档。
+- [[Concepts/DJI Cloud API Release History|DJI Cloud API 版本发布历史]] 记录：
+  DJI Cloud API Demo 项目在 2025-04-10 被宣布停止维护，2025 年后期版本增加了
+  DJI Dock 3 和 Matrice 400 相关能力。
 
-## Source Manifest
+## 来源清单
 
-| Source file | Main contribution |
+| 来源文件 | 主要贡献 |
 | --- | --- |
-| `raw/上云API-文档阅读指引.md` | Reading map, feature matrix, and API overview notes. |
-| `raw/上云API-安全飞行须知.md` | Safety-critical feature recommendations and firmware-upgrade guidance. |
-| `raw/上云API-版本发布记录.md` | Version timeline, demo end-of-maintenance notice, feature additions, and minimum firmware notes. |
-| `raw/基本介绍-产品介绍.md` | Product motivation and core design idea. |
-| `raw/基本介绍-产品支持.md` | Supported aircraft, controllers, docks, payload identifiers, and enumeration rules. |
-| `raw/基本介绍-产品架构.md` | End-to-end cloud architecture and required platform services. |
-| `raw/基本概念-HTTPS.md` | HTTP API shape, headers, response format, and Pilot error behavior. |
-| `raw/基本概念-JSBridge.md` | Webview/native bridge model for DJI Pilot 2. |
-| `raw/基本概念-MQTT.md` | MQTT 5.0 pub/sub model and DJI topic/payload conventions. |
-| `raw/基本概念-WebSocket.md` | WebSocket channel and push message format. |
-| `raw/基本概念-名词解释.md` | Glossary for products, components, gateway devices, thing models, topology, and online states. |
-| `raw/基本概念-物模型.md` | Thing model structure and data trigger mechanisms. |
-| `raw/Pilot 功能集-Pilot 上云.md` | Pilot cloud login, token, license, MQTT module load, and workspace setup. |
-| `raw/Pilot 功能集-地图元素.md` | Workspace-scoped map element sync across Pilot and web clients. |
-| `raw/Pilot 功能集-媒体管理.md` | Media upload flow, fast upload, temporary credentials, and result callback. |
-| `raw/Pilot 功能集-态势感知.md` | Device topology and location awareness in a workspace. |
-| `raw/Pilot 功能集-打开第三方 App.md` | Launching another Android app from Pilot Webview. |
-| `raw/Pilot 功能集-指令飞行和远程控制.md` | Remote control authorization, DRC, payload control, flyto, and one-key takeoff. |
-| `raw/Pilot 功能集-直播功能.md` | Live streaming architecture and supported protocols. |
-| `raw/Pilot 功能集-航线管理.md` | Wayline file listing, download, upload, duplicate-name checks, and favorites. |
-| `raw/Pilot 功能集-通过 JSBridge 获取日志.md` | Encrypted Pilot log collection through JSBridge. |
+| `raw/上云API-文档阅读指引.md` | 阅读路径、功能矩阵和 API 概览。 |
+| `raw/上云API-安全飞行须知.md` | 安全关键能力建议和固件升级指引。 |
+| `raw/上云API-版本发布记录.md` | 版本时间线、Demo 停止维护通知、功能新增和最低固件说明。 |
+| `raw/基本介绍-产品介绍.md` | 产品动机和核心设计思路。 |
+| `raw/基本介绍-产品支持.md` | 支持的飞行器、遥控器、机场、负载标识符和枚举规则。 |
+| `raw/基本介绍-产品架构.md` | 端到端上云架构和必需的平台服务。 |
+| `raw/基本概念-HTTPS.md` | HTTP API 形态、请求头、响应格式和 Pilot 错误行为。 |
+| `raw/基本概念-JSBridge.md` | DJI Pilot 2 Webview 与原生能力的桥接模型。 |
+| `raw/基本概念-MQTT.md` | MQTT 5.0 发布/订阅模型和 DJI Topic/Payload 约定。 |
+| `raw/基本概念-WebSocket.md` | WebSocket 通道和推送消息格式。 |
+| `raw/基本概念-名词解释.md` | 产品、组件、网关设备、物模型、拓扑和在线状态等术语。 |
+| `raw/基本概念-物模型.md` | 物模型结构和数据触发机制。 |
+| `raw/Pilot 功能集-Pilot 上云.md` | Pilot 上云登录、Token、License、MQTT 模块加载和工作空间设置。 |
+| `raw/Pilot 功能集-地图元素.md` | 工作空间范围内 Pilot 与 Web 客户端的地图元素同步。 |
+| `raw/Pilot 功能集-媒体管理.md` | 媒体上传流程、快速上传、临时凭证和结果回调。 |
+| `raw/Pilot 功能集-态势感知.md` | 工作空间内设备拓扑和位置感知。 |
+| `raw/Pilot 功能集-打开第三方 App.md` | 从 Pilot Webview 打开其他 Android App。 |
+| `raw/Pilot 功能集-指令飞行和远程控制.md` | 远程控制授权、DRC、负载控制、flyto 和一键起飞。 |
+| `raw/Pilot 功能集-直播功能.md` | 直播架构和支持协议。 |
+| `raw/Pilot 功能集-航线管理.md` | 航线文件列表、下载、上传、重名检查和收藏。 |
+| `raw/Pilot 功能集-通过 JSBridge 获取日志.md` | 通过 JSBridge 获取加密 Pilot 日志。 |
+| `raw/机场功能集-AI 目标识别.md` | Dock 3 AI 识别、SEI 解析、置信度模式、目标跟随和 AI 状态推送。 |
+| `raw/机场功能集-HMS 功能.md` | HMS 全量告警上报、告警文案 Key 构造和变量填充规则。 |
+| `raw/机场功能集-固件升级.md` | 机场和飞行器固件包管理、升级判断输入、升级优先级和进度上报。 |
+| `raw/机场功能集-媒体管理.md` | 机场媒体下载并自动上传到第三方对象存储，以及元数据、PPK/RTCM 上传说明。 |
+| `raw/机场功能集-指令飞行和远程控制.md` | 机场 DRC、负载控制、flyto、一键起飞、模拟器说明、喊话器控制和探照灯控制。 |
+| `raw/机场功能集-机场上云.md` | Pilot 引导的机场上云、License 校验、云端配置、组织绑定和 MQTT SSL 说明。 |
+| `raw/机场功能集-直播功能.md` | 机场和飞行器负载直播控制及支持的直播类型。 |
+| `raw/机场功能集-自定义飞行区.md` | 同步到项目机场的自定义作业区和限飞区。 |
+| `raw/机场功能集-航线管理.md` | 机场航线任务下发/执行/取消/进度流程、模拟器模式、断点续飞和 NTP 约束。 |
+| `raw/机场功能集-蛙跳任务.md` | Dock 2 和 Dock 3 在起飞机场和降落机场之间执行蛙跳任务。 |
+| `raw/机场功能集-设备管理.md` | 机场设备拓扑、属性上报和云端属性设置。 |
+| `raw/机场功能集-远程日志.md` | 机场和飞行器远程日志列表获取、选中上传、取消和对象存储诊断流程。 |
+| `raw/机场功能集-远程调试.md` | 用于无人值守排障的远程命令和任务执行。 |
+| `raw/调试途径-MQTT调试工具.md` | 使用 MQTTX 作为跨平台 MQTT 客户端进行调试。 |
+| `raw/调试途径-Pilot Webview调试.md` | 使用 Chrome DevTools、vConsole 或 vConsole Webpack 插件调试 Pilot Webview。 |
+| `raw/调试途径-Pilot日志导出.md` | 飞行器、遥控器、DJI Pilot 2 和机场日志导出，以及录屏截屏辅助定位。 |
 
-## Not Ingested As Sources
+## 未作为来源 ingest
 
-- `raw/README.md` is local repository guidance.
-- `raw/.obsidian/` contains editor state, not domain knowledge.
-
+- `raw/README.md` 是本地仓库说明。
+- `raw/.obsidian/` 是编辑器状态，不是领域知识。

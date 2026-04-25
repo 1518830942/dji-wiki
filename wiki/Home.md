@@ -5,23 +5,29 @@ created: 2026-04-25
 updated: 2026-04-25
 sources:
   - llm-wiki.md
+  - wiki/Sources/DJI Cloud API Source Pack.md
 ---
 
-# Home
+# 首页
 
-This wiki implements the [[Concepts/LLM Wiki]] pattern for a persistent,
-LLM-maintained knowledge base.
+本 wiki 实现 [[Concepts/LLM Wiki|LLM Wiki]] 模式，用于维护一个持久的、
+由 LLM 生成和更新的知识库。
 
-The current domain focus is [[Concepts/DJI Cloud API]], seeded from the DJI
-Cloud API markdown documents under `raw/`. The source batch is summarized in
-[[Sources/DJI Cloud API Source Pack]], with core synthesis pages for
-[[Concepts/DJI Cloud API Architecture]], [[Concepts/DJI Cloud API Protocols]],
-[[Concepts/Pilot Feature Sets]], [[Concepts/DJI Cloud API Thing Model]],
-[[Concepts/DJI Product Support]], and [[Concepts/DJI Cloud API Release History]].
+当前领域重点是 [[Concepts/DJI Cloud API|DJI Cloud API]]，资料来自 `raw/`
+目录下的 DJI Cloud API Markdown 文档。该批来源汇总在
+[[Sources/DJI Cloud API Source Pack|DJI Cloud API 来源包]]，核心综合页面包括
+[[Concepts/DJI Cloud API Architecture|DJI Cloud API 架构]]、
+[[Concepts/DJI Cloud API Protocols|DJI Cloud API 协议]]、
+[[Concepts/Pilot Feature Sets|Pilot 功能集]]、
+[[Concepts/Dock Feature Sets|机场功能集]]、
+[[Concepts/DJI Cloud API Debugging|DJI Cloud API 调试]]、
+[[Concepts/DJI Cloud API Thing Model|DJI Cloud API 物模型]]、
+[[Concepts/DJI Product Support|DJI 产品支持]] 和
+[[Concepts/DJI Cloud API Release History|DJI Cloud API 版本发布历史]]。
 
-## Current Scope
+## 当前范围
 
-- Preserve raw sources as evidence.
-- Let the LLM maintain generated markdown pages under `wiki/`.
-- Keep `wiki/index.md` and `wiki/log.md` current.
-- Use `scripts/wiki_check.py` as a basic structural safety check.
+- 将原始资料作为证据保留。
+- 由 LLM 维护 `wiki/` 下的生成 Markdown 页面。
+- 保持 `wiki/index.md` 和 `wiki/log.md` 最新。
+- 使用 `scripts/wiki_check.py` 做基础结构校验。

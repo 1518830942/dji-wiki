@@ -7,31 +7,27 @@ sources:
   - raw/上云API-安全飞行须知.md
 ---
 
-# Flight Safety Requirements
+# 飞行安全要求
 
-DJI's safety notice strongly recommends implementing several cloud-side
-capabilities to preserve maintenance support, incident analysis, and operational
-stability for Cloud API deployments.
+DJI 的安全飞行须知强烈建议实现多项云端能力，以保障 Cloud API 部署的维护
+支持、事故分析和运行稳定性。
 
-## Recommended Critical Capabilities
+## 建议实现的关键能力
 
-- Remote log collection.
-- Remote firmware upgrade.
-- HMS health alarm handling.
-- Remote debugging.
-- Displaying the aircraft's last disconnected location by requiring latitude and
-  longitude OSD reporting through the dock or controller.
-- Persisting planned-library task records after task distribution.
+- 远程日志获取。
+- 远程固件升级。
+- HMS 健康告警处理。
+- 远程调试。
+- 展示飞行器最后一次失联位置，要求机场或遥控器通过 OSD 上报经纬度。
+- 在任务下发后持久化计划库任务记录。
 
-## Firmware Maintenance
+## 固件维护
 
-The source recommends encouraging customers to upgrade docks and aircraft when
-new firmware is released. Firmware versions should be checked from official DJI
-product download pages and cross-checked with [[Concepts/DJI Cloud API Release History]].
+来源建议在新固件发布时引导客户升级机场和飞行器。固件版本应从 DJI 官方产品
+下载页确认，并与 [[Concepts/DJI Cloud API Release History|DJI Cloud API 版本发布历史]]
+交叉核对。
 
-## Design Implication
+## 设计影响
 
-Do not treat flight-safety support as a later add-on. It affects observability,
-maintenance, incident response, and customer support obligations for production
-Cloud API systems.
-
+不要把飞行安全支持当成后续附加项。它会影响生产级 Cloud API 系统的可观测性、
+维护、事故响应和客户支持责任。
