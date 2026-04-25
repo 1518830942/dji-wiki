@@ -12,10 +12,12 @@ sources:
 This wiki implements the [[Concepts/LLM Wiki]] pattern for a persistent,
 LLM-maintained knowledge base.
 
-The current repository starts with one seed source, `llm-wiki.md`, summarized in
-[[Sources/LLM Wiki Pattern]]. Future source documents should be placed under
-`raw/`, ingested through [[Workflows/Ingest]], queried through
-[[Workflows/Query]], and periodically checked through [[Workflows/Lint]].
+The current domain focus is [[Concepts/DJI Cloud API]], seeded from the DJI
+Cloud API markdown documents under `raw/`. The source batch is summarized in
+[[Sources/DJI Cloud API Source Pack]], with core synthesis pages for
+[[Concepts/DJI Cloud API Architecture]], [[Concepts/DJI Cloud API Protocols]],
+[[Concepts/Pilot Feature Sets]], [[Concepts/DJI Cloud API Thing Model]],
+[[Concepts/DJI Product Support]], and [[Concepts/DJI Cloud API Release History]].
 
 ## Current Scope
 
@@ -23,4 +25,3 @@ The current repository starts with one seed source, `llm-wiki.md`, summarized in
 - Let the LLM maintain generated markdown pages under `wiki/`.
 - Keep `wiki/index.md` and `wiki/log.md` current.
 - Use `scripts/wiki_check.py` as a basic structural safety check.
-
