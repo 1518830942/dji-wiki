@@ -67,6 +67,44 @@ source_paths:
   - raw/API-机场上云-MQTT-飞行器M3D和M3TD设备属性.md
   - raw/API-机场上云-MQTT-飞行器M4D和M4TD设备属性.md
   - raw/Clippings/API-机场上云-MQTT-机场DJI Dock1 PSDK功能.md
+  - raw/API-机场上云-MQTT-机场DJI Dock2设备管理.md
+  - raw/API-机场上云-MQTT-机场DJI Dock2设备属性.md
+  - raw/API-机场上云-MQTT-机场DJI Dock2组织管理.md
+  - raw/API-机场上云-MQTT-机场DJI Dock2航线管理.md
+  - raw/API-机场上云-MQTT-机场DJI Dock2指令飞行.md
+  - raw/API-机场上云-MQTT-机场DJI Dock2直播功能.md
+  - raw/API-机场上云-MQTT-机场DJI Dock2媒体管理.md
+  - raw/API-机场上云-MQTT-机场DJI Dock2固件升级.md
+  - raw/API-机场上云-MQTT-机场DJI Dock2远程日志.md
+  - raw/API-机场上云-MQTT-机场DJI Dock2远程调试.md
+  - raw/API-机场上云-MQTT-机场DJI Dock2远程控制.md
+  - raw/API-机场上云-MQTT-机场DJI Dock2配置更新.md
+  - raw/API-机场上云-MQTT-机场DJI Dock2 AirSense.md
+  - raw/API-机场上云-MQTT-机场DJI Dock2 HMS管理.md
+  - raw/API-机场上云-MQTT-机场DJI Dock2自定义飞行区.md
+  - raw/API-机场上云-MQTT-机场DJI Dock2远程解禁.md
+  - raw/API-机场上云-MQTT-机场DJI Dock2 ESDK互联互通.md
+  - raw/API-机场上云-MQTT-机场DJI Dock2 PSDK互联互通.md
+  - raw/API-机场上云-MQTT-机场DJI Dock2 PSDK功能.md
+  - raw/API-机场上云-MQTT-机场DJI Dock3设备管理.md
+  - raw/API-机场上云-MQTT-机场DJI Dock3设备属性.md
+  - raw/API-机场上云-MQTT-机场DJI Dock3组织管理.md
+  - raw/API-机场上云-MQTT-机场DJI Dock3航线管理.md
+  - raw/API-机场上云-MQTT-机场DJI Dock3指令飞行.md
+  - raw/API-机场上云-MQTT-机场DJI Dock3远程控制.md
+  - raw/API-机场上云-MQTT-机场DJI Dock3直播功能.md
+  - raw/API-机场上云-MQTT-机场DJI Dock3媒体管理.md
+  - raw/API-机场上云-MQTT-机场DJI Dock3固件升级.md
+  - raw/API-机场上云-MQTT-机场DJI Dock3远程日志.md
+  - raw/API-机场上云-MQTT-机场DJI Dock3远程调试.md
+  - raw/API-机场上云-MQTT-机场DJI Dock3配置更新.md
+  - raw/API-机场上云-MQTT-机场DJI Dock3 AirSence.md
+  - raw/API-机场上云-MQTT-机场DJI Dock3 HMS管理.md
+  - raw/API-机场上云-MQTT-机场DJI Dock3自定义飞行区.md
+  - raw/API-机场上云-MQTT-机场DJI Dock3远程解禁.md
+  - raw/API-机场上云-MQTT-机场DJI Dock3 ESDK互联互通.md
+  - raw/API-机场上云-MQTT-机场DJI Dock3 PSDK互联互通.md
+  - raw/API-机场上云-MQTT-机场DJI Dock3 PSDK功能.md
 ---
 
 # DJI Cloud API 来源包
@@ -74,7 +112,7 @@ source_paths:
 本来源包汇总 2026-04-25 至 2026-04-27 放入 `raw/` 的 DJI Cloud API Markdown 文档。这些
 文档覆盖产品模型、架构、协议、支持设备、安全要求、版本发布记录、DJI Pilot 2
 功能集、DJI Dock 功能集、WPML 航线文件格式标准、调试途径、DJI Dock 1 MQTT API
-详细参考和飞行器设备属性。
+详细参考、DJI Dock 2 MQTT API 详细参考、DJI Dock 3 MQTT API 详细参考和飞行器设备属性。
 
 ## 长期要点
 
@@ -97,6 +135,12 @@ source_paths:
   Webview 调试、vConsole 和日志导出等排障入口。
 - [[Concepts/DJI Dock 1 MQTT API Reference|DJI Dock 1 MQTT API 参考]] 完整列出了 DJI Dock 1 的
   MQTT Topic 体系、14 个功能模块的 Service/Event/Request 接口和 DRC 通道协议。
+- [[Concepts/DJI Dock 2 MQTT API Reference|DJI Dock 2 MQTT API 参考]] 完整列出了 DJI Dock 2 的
+  MQTT Topic 体系、16 个功能模块的 Service/Event/Request 接口、DRC 通道协议和远程控制通道，
+  突出蛙跳任务、空中航线、远程控制和 eSIM 管理等 Dock 2 新增能力。
+- [[Concepts/DJI Dock 3 MQTT API Reference|DJI Dock 3 MQTT API 参考]] 完整列出了 DJI Dock 3 的
+  MQTT Topic 体系、17 个功能模块的 Service/Event/Request 接口、DRC 通道协议和远程控制通道，
+  突出航线避障记录上报、一键 RTK 标定、静音模式、空中回传、per-device eSIM 管理和 FPV 视角切换等 Dock 3 新增能力。
 - [[Concepts/DJI Aircraft MQTT Properties|DJI 飞行器 MQTT 设备属性]] 汇总 M30/M30T、
   M3D/M3TD、M4D/M4TD 的设备属性定义、pushMode/accessMode 和蛙跳场景增强能力。
 - [[Concepts/Flight Safety Requirements|飞行安全要求]] 应被视为生产级云端集成的
@@ -172,6 +216,44 @@ source_paths:
 | `raw/API-机场上云-MQTT-飞行器M3D和M3TD设备属性.md` | M3D/M3TD 设备属性，增加蛙跳多网关/4G Dongle eSIM/离线地图支持。 |
 | `raw/API-机场上云-MQTT-飞行器M4D和M4TD设备属性.md` | M4D/M4TD 设备属性，同 M3D/M3TD 结构，适配 Dock 3。 |
 | `raw/Clippings/API-机场上云-MQTT-机场DJI Dock1 PSDK功能.md` | PSDK UI 资源上传、浮窗文本、喊话器（音频/TTS播放/重播/停止/模式/音量）。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock2设备管理.md` | Dock 2 设备拓扑更新 `update_topo`，含子设备上线/下线状态协议。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock2设备属性.md` | DJI Dock 2 完整属性集：机场状态、环境、充电、电池保养、空调、直播能力、网络、eSIM。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock2组织管理.md` | Dock 2 组织绑定 API。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock2航线管理.md` | 航线任务下发/执行/取消、蛙跳任务、空中航线、任务进度、返航信息、断点续飞。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock2指令飞行.md` | DRC 模式、飞行/负载控制权、stick_control、一键起飞、flyto、相机/云台/红外测温负载控制。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock2直播功能.md` | 直播开始/停止、清晰度设置、镜头切换、相机源切换，支持 Agora/RTMP/GB28181/WebRTC。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock2媒体管理.md` | 媒体上传临时凭证获取、上传优先级调整、上传结果回调（含元数据）。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock2固件升级.md` | `ota_create` 下发升级任务（一致性/普通升级）、`ota_progress` 进度上报。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock2远程日志.md` | 日志列表获取/上传/取消、上传进度事件，支持飞行器和机场日志模块。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock2远程调试.md` | 调试模式、舱盖/充电/补光灯控制、飞行器开关机、格式化、空调/声光报警、eSIM 管理。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock2远程控制.md` | Dock 2 新增的 DRC 远程控制：相机状态上报、光圈/快门/ISO/机械快门/去畸变控制、强制/紧急降落、夜航灯、隐蔽模式。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock2配置更新.md` | 设备请求云端配置（NTP、App ID/Key/License），通过 `requests_reply` 下发。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock2 AirSense.md` | `airsense_warning` 民航飞机告警事件。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock2 HMS管理.md` | `hms` 健康告警上报。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock2自定义飞行区.md` | 飞行区文件同步/获取/更新（Dock 2 改为 services 下发）、飞行器与飞行区距离告警。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock2远程解禁.md` | 解禁证书列表/启用禁用/更新（Dock 2 改为 services 下发）。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock2 ESDK互联互通.md` | ESDK 自定义数据双向传输（≤256 字节）。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock2 PSDK互联互通.md` | PSDK 自定义数据双向传输（≤256 字节）。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock2 PSDK功能.md` | Dock 2 的 PSDK UI 资源上传、浮窗文本、喊话器和上传凭证获取。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock3设备管理.md` | Dock 3 设备拓扑更新协议。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock3设备属性.md` | DJI Dock 3 完整属性集：新增静音模式、空中回传、保养信息、搜星状态、备用电池、充电状态等。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock3组织管理.md` | Dock 3 组织绑定 API。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock3航线管理.md` | 航线任务下发/执行/取消、蛙跳任务、空中航线、任务进度、返航信息、条件任务、断点续飞。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock3指令飞行.md` | DRC 模式、飞行/负载控制权、一键起飞、flyto、负载控制、避障记录上报 `obstacle_avoidance_notify`、DRC 通道协议。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock3远程控制.md` | DRC 相机远程控制：状态上报和远程操控指令。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock3直播功能.md` | 直播开始/停止、清晰度设置、镜头切换、相机源切换（含 FPV 舱内/舱外视角）。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock3媒体管理.md` | 媒体上传临时凭证获取、上传优先级调整、上传结果回调（含元数据）。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock3固件升级.md` | `ota_create` 下发升级任务、`ota_progress` 进度上报。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock3远程日志.md` | 日志列表获取/上传/取消、上传进度事件。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock3远程调试.md` | 调试模式、舱盖/充电/补光灯控制、飞行器开关机、格式化、空调（含除湿）、声光报警、per-device eSIM/SIM管理、一键标定。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock3配置更新.md` | 设备请求云端配置。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock3 AirSence.md` | 民航飞机告警事件。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock3 HMS管理.md` | 健康告警上报。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock3自定义飞行区.md` | 飞行区文件同步/获取/更新。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock3远程解禁.md` | 解禁证书管理。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock3 ESDK互联互通.md` | ESDK 自定义数据双向传输。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock3 PSDK互联互通.md` | PSDK 自定义数据双向传输。 |
+| `raw/API-机场上云-MQTT-机场DJI Dock3 PSDK功能.md` | PSDK UI 资源上传、浮窗文本、喊话器。 |
 
 ## 未作为来源 ingest
 

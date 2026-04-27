@@ -15,6 +15,8 @@
 - [[Concepts/Dock Feature Sets|机场功能集]] - 无人值守云端作业中的 DJI Dock 功能摘要。
 - [[Concepts/WPML Wayline Format|WPML 航线文件格式标准]] - KMZ 航线资产、`template.kml`、`waylines.wpml` 和共用 WPML 元素。
 - [[Concepts/DJI Dock 1 MQTT API Reference|DJI Dock 1 MQTT API 参考]] - DJI Dock 1 的 MQTT Topic 体系、14 个功能模块 API 和 DRC 通道协议。
+- [[Concepts/DJI Dock 2 MQTT API Reference|DJI Dock 2 MQTT API 参考]] - DJI Dock 2 的 MQTT Topic 体系、16 个功能模块 API、蛙跳任务、空中航线和远程控制通道。
+- [[Concepts/DJI Dock 3 MQTT API Reference|DJI Dock 3 MQTT API 参考]] - DJI Dock 3 的 MQTT Topic 体系、17 个功能模块 API、避障记录上报、一键 RTK 标定和 per-device eSIM 管理。
 - [[Concepts/DJI Aircraft MQTT Properties|DJI 飞行器 MQTT 设备属性]] - M30/M30T、M3D/M3TD、M4D/M4TD 的设备属性定义与差异。
 - [[Concepts/DJI Cloud API Debugging|DJI Cloud API 调试]] - MQTT、Pilot Webview 和日志导出排障入口。
 - [[Concepts/Flight Safety Requirements|飞行安全要求]] - DJI 建议实现的安全关键能力。

@@ -87,3 +87,44 @@ DJI Pilot 2 和机场日志导出流程。
   [[Concepts/DJI Aircraft MQTT Properties|DJI 飞行器 MQTT 设备属性]] 的链接。
 
 未发现页面间矛盾、过时主张或需要新建概念页的孤立主题。
+
+## [2026-04-27] ingest | DJI Dock 2 MQTT API 详细参考
+
+将 19 个未 ingest 的 `raw/` DJI Dock 2 MQTT API 文档补充到
+[[Sources/DJI Cloud API Source Pack|DJI Cloud API 来源包]]。创建
+[[Concepts/DJI Dock 2 MQTT API Reference|DJI Dock 2 MQTT API 参考]]，
+覆盖 Topic 体系、设备管理、组织管理、航线管理（含蛙跳任务和空中航线）、
+指令飞行与 DRC、远程控制、直播功能、媒体管理、固件升级、远程日志、远程调试（含 eSIM 管理）、
+配置更新、AirSense、HMS 管理、自定义飞行区、远程解禁、ESDK/PSDK 互联互通和 PSDK 功能。
+
+更新 [[Concepts/Dock Feature Sets|机场功能集]]、[[Home|首页]]、`wiki/index.md`
+和 [[Sources/DJI Cloud API Source Pack|DJI Cloud API 来源包]] 以纳入 Dock 2 内容。
+
+## [2026-04-27] ingest | DJI Dock 3 MQTT API 详细参考
+
+将 19 个未 ingest 的 `raw/` DJI Dock 3 MQTT API 文档补充到
+[[Sources/DJI Cloud API Source Pack|DJI Cloud API 来源包]]。创建
+[[Concepts/DJI Dock 3 MQTT API Reference|DJI Dock 3 MQTT API 参考]]，
+覆盖 Topic 体系、设备管理（含静音模式、空中回传、保养信息等新属性）、组织管理、
+航线管理（含蛙跳任务和空中航线）、指令飞行与 DRC（含避障记录上报 `obstacle_avoidance_notify`）、
+远程控制、直播功能（含 FPV 舱内/舱外视角切换）、媒体管理、固件升级、远程日志、
+远程调试（含 per-device eSIM/SIM 管理和一键标定 `rtk_calibration`）、
+配置更新、AirSense、HMS 管理、自定义飞行区、远程解禁、ESDK/PSDK 互联互通和 PSDK 功能。
+
+更新 [[Home|首页]]、`wiki/index.md` 和
+[[Sources/DJI Cloud API Source Pack|DJI Cloud API 来源包]] 以纳入 Dock 3 内容。
+
+## [2026-04-27] lint | Dock 3 交叉链接与涉及页面补充
+
+运行 `python3 scripts/wiki_check.py` 通过。人肉审查完成以下补充：
+
+- **交叉链接补充** — [[Concepts/Dock Feature Sets|机场功能集]] 新增指向
+  [[Concepts/DJI Dock 3 MQTT API Reference|DJI Dock 3 MQTT API 参考]] 的链接。
+- **Frontmatter 更新** — [[Concepts/Dock Feature Sets|机场功能集]] 的 `updated`
+  字段更新为 2026-04-27。
+- **已有页面验证** — [[Concepts/DJI Product Support|DJI 产品支持]]、
+  [[Concepts/DJI Cloud API Release History|DJI Cloud API 版本发布历史]] 和
+  [[Concepts/DJI Aircraft MQTT Properties|DJI 飞行器 MQTT 设备属性]] 中已有对
+  Dock 3 和 M4D/M4TD 飞行器的引用，无需额外调整。
+
+未发现断链、页面间矛盾、过时主张或需要新建概念页的孤立主题。

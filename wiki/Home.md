@@ -25,7 +25,9 @@ sources:
 [[Concepts/DJI Cloud API Thing Model|DJI Cloud API 物模型]]、
 [[Concepts/DJI Product Support|DJI 产品支持]] 和
 [[Concepts/DJI Cloud API Release History|DJI Cloud API 版本发布历史]]、
-[[Concepts/DJI Dock 1 MQTT API Reference|DJI Dock 1 MQTT API 参考]] 和
+[[Concepts/DJI Dock 1 MQTT API Reference|DJI Dock 1 MQTT API 参考]]、
+[[Concepts/DJI Dock 2 MQTT API Reference|DJI Dock 2 MQTT API 参考]]、
+[[Concepts/DJI Dock 3 MQTT API Reference|DJI Dock 3 MQTT API 参考]] 和
 [[Concepts/DJI Aircraft MQTT Properties|DJI 飞行器 MQTT 设备属性]]。
 
 ## 当前范围

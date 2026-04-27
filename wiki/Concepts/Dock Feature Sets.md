@@ -2,7 +2,7 @@
 type: concept
 status: active
 created: 2026-04-25
-updated: 2026-04-25
+updated: 2026-04-27
 sources:
   - raw/机场功能集-AI 目标识别.md
   - raw/机场功能集-HMS 功能.md
@@ -25,6 +25,11 @@ sources:
 机场功能集描述第三方云如何通过 [[Concepts/DJI Cloud API Protocols|DJI Cloud API 协议]]、
 [[Concepts/DJI Cloud API Thing Model|DJI Cloud API 物模型]]、对象存储和 Web
 控制台操作 DJI Dock、与机场配对的飞行器，以及受支持的负载。
+
+Dock 1、Dock 2 和 Dock 3 的 MQTT API 详细参考分别见
+[[Concepts/DJI Dock 1 MQTT API Reference|DJI Dock 1 MQTT API 参考]]、
+[[Concepts/DJI Dock 2 MQTT API Reference|DJI Dock 2 MQTT API 参考]] 和
+[[Concepts/DJI Dock 3 MQTT API Reference|DJI Dock 3 MQTT API 参考]]。
 
 ## 上云流程
 
