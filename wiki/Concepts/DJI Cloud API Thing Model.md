@@ -36,4 +36,5 @@ DJI Cloud API 物模型将硬件能力表示为云端可读取的 JSON。它让�
 
 物模型减少了跨产品的重复适配。如果通用属性、服务和事件保持稳定，云平台
 就可以在不同设备和新增产品之间复用业务逻辑与 UI 组件。产品支持和身份规则
-记录在 [[Concepts/DJI Product Support|DJI 产品支持]] 中。
+记录在 [[Concepts/DJI Product Support|DJI 产品支持]] 中。飞行器的具体属性
+定义和差异见 [[Concepts/DJI Aircraft MQTT Properties|DJI 飞行器 MQTT 设备属性]]。

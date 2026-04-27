@@ -2,10 +2,10 @@
 type: overview
 status: seed
 created: 2026-04-25
-updated: 2026-04-25
+updated: 2026-04-27
 sources:
-  - llm-wiki.md
-  - wiki/Sources/DJI Cloud API Source Pack.md
+  - Sources/LLM Wiki Pattern
+  - Sources/DJI Cloud API Source Pack
 ---
 
 # 首页
@@ -24,7 +24,9 @@ sources:
 [[Concepts/DJI Cloud API Debugging|DJI Cloud API 调试]]、
 [[Concepts/DJI Cloud API Thing Model|DJI Cloud API 物模型]]、
 [[Concepts/DJI Product Support|DJI 产品支持]] 和
-[[Concepts/DJI Cloud API Release History|DJI Cloud API 版本发布历史]]。
+[[Concepts/DJI Cloud API Release History|DJI Cloud API 版本发布历史]]、
+[[Concepts/DJI Dock 1 MQTT API Reference|DJI Dock 1 MQTT API 参考]] 和
+[[Concepts/DJI Aircraft MQTT Properties|DJI 飞行器 MQTT 设备属性]]。
 
 ## 当前范围
 

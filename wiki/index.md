@@ -14,6 +14,8 @@
 - [[Concepts/Pilot Feature Sets|Pilot 功能集]] - 云端集成中的 DJI Pilot 2 功能摘要。
 - [[Concepts/Dock Feature Sets|机场功能集]] - 无人值守云端作业中的 DJI Dock 功能摘要。
 - [[Concepts/WPML Wayline Format|WPML 航线文件格式标准]] - KMZ 航线资产、`template.kml`、`waylines.wpml` 和共用 WPML 元素。
+- [[Concepts/DJI Dock 1 MQTT API Reference|DJI Dock 1 MQTT API 参考]] - DJI Dock 1 的 MQTT Topic 体系、14 个功能模块 API 和 DRC 通道协议。
+- [[Concepts/DJI Aircraft MQTT Properties|DJI 飞行器 MQTT 设备属性]] - M30/M30T、M3D/M3TD、M4D/M4TD 的设备属性定义与差异。
 - [[Concepts/DJI Cloud API Debugging|DJI Cloud API 调试]] - MQTT、Pilot Webview 和日志导出排障入口。
 - [[Concepts/Flight Safety Requirements|飞行安全要求]] - DJI 建议实现的安全关键能力。
 - [[Concepts/LLM Wiki|LLM Wiki]] - LLM 维护型知识库的核心模式。

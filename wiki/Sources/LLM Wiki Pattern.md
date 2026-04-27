@@ -2,8 +2,8 @@
 type: source
 status: seed
 created: 2026-04-25
-updated: 2026-04-25
-source_path: llm-wiki.md
+updated: 2026-04-27
+original_source: llm-wiki.md (已移除，内容已完整收录于本页)
 ---
 
 # LLM Wiki 模式

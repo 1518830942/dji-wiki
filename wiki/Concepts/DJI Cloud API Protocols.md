@@ -36,7 +36,8 @@ HTTPS 接口遵循包含模块、API 版本、资源路径和可选查询字符�
 
 MQTT 是物联网消息骨干。DJI 的 Topic 前缀包括用于基础上云能力的 `sys/`
 和用于物模型属性、服务、事件的 `thing/`。Payload 通常包含 `tid`、`bid`、
-`method`、`data` 和 `timestamp`。
+`method`、`data` 和 `timestamp`。完整的 DJI Dock 1 Topic 体系和功能模块 API
+见 [[Concepts/DJI Dock 1 MQTT API Reference|DJI Dock 1 MQTT API 参考]]。
 
 ## JSBridge 要点
 
