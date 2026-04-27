@@ -28,6 +28,8 @@ DJI Cloud API 是 DJI 面向行业设备的集成模式，用于将无人机、�
   [[Concepts/Pilot Feature Sets|Pilot 功能集]]。
 - DJI Dock 集成应视为无人值守的作业系统，覆盖任务、维护、直播和远程控制：
   见 [[Concepts/Dock Feature Sets|机场功能集]]。
+- 航线任务以 WPML/KMZ 作为可复用文件资产：见
+  [[Concepts/WPML Wayline Format|WPML 航线文件格式标准]]。
 - 产品和固件兼容性是一级设计输入：见
   [[Concepts/DJI Product Support|DJI 产品支持]] 和
   [[Concepts/DJI Cloud API Release History|DJI Cloud API 版本发布历史]]。

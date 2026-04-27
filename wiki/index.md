@@ -13,6 +13,7 @@
 - [[Concepts/DJI Cloud API Release History|DJI Cloud API 版本发布历史]] - 版本发布记录来源的长期摘要。
 - [[Concepts/Pilot Feature Sets|Pilot 功能集]] - 云端集成中的 DJI Pilot 2 功能摘要。
 - [[Concepts/Dock Feature Sets|机场功能集]] - 无人值守云端作业中的 DJI Dock 功能摘要。
+- [[Concepts/WPML Wayline Format|WPML 航线文件格式标准]] - KMZ 航线资产、`template.kml`、`waylines.wpml` 和共用 WPML 元素。
 - [[Concepts/DJI Cloud API Debugging|DJI Cloud API 调试]] - MQTT、Pilot Webview 和日志导出排障入口。
 - [[Concepts/Flight Safety Requirements|飞行安全要求]] - DJI 建议实现的安全关键能力。
 - [[Concepts/LLM Wiki|LLM Wiki]] - LLM 维护型知识库的核心模式。

@@ -44,3 +44,11 @@ Wiki 维护的追加式历史。条目使用 `## [YYYY-MM-DD] type | Title` 格�
 [[Concepts/DJI Cloud API Debugging|DJI Cloud API 调试]]，覆盖 MQTTX 调试、
 Pilot Webview 的 Chrome DevTools 与 vConsole 调试，以及飞行器、遥控器、
 DJI Pilot 2 和机场日志导出流程。
+
+## [2026-04-25] ingest | WPML 航线文件格式标准
+
+将 `raw/航线文件格式标准-*` 文档 ingest 到
+[[Sources/DJI Cloud API Source Pack|DJI Cloud API 来源包]]，并创建
+[[Concepts/WPML Wayline Format|WPML 航线文件格式标准]]，覆盖 KMZ 包结构、
+`template.kml` 模板文件、`waylines.wpml` 执行文件、`res` 资源目录、共用元素、
+航点动作和高度转换注意事项。`raw/.DS_Store` 作为系统元数据未作为领域来源。

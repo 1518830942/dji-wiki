@@ -20,6 +20,7 @@ sources:
 [[Concepts/DJI Cloud API Protocols|DJI Cloud API 协议]]、
 [[Concepts/Pilot Feature Sets|Pilot 功能集]]、
 [[Concepts/Dock Feature Sets|机场功能集]]、
+[[Concepts/WPML Wayline Format|WPML 航线文件格式标准]]、
 [[Concepts/DJI Cloud API Debugging|DJI Cloud API 调试]]、
 [[Concepts/DJI Cloud API Thing Model|DJI Cloud API 物模型]]、
 [[Concepts/DJI Product Support|DJI 产品支持]] 和

@@ -38,6 +38,10 @@ source_paths:
   - raw/机场功能集-设备管理.md
   - raw/机场功能集-远程日志.md
   - raw/机场功能集-远程调试.md
+  - raw/航线文件格式标准-总体介绍.md
+  - raw/航线文件格式标准-共用元素信息.md
+  - raw/航线文件格式标准-template.kmls说明.md
+  - raw/航线文件格式标准-wayline.wpml说明.md
   - raw/调试途径-MQTT调试工具.md
   - raw/调试途径-Pilot Webview调试.md
   - raw/调试途径-Pilot日志导出.md
@@ -47,7 +51,7 @@ source_paths:
 
 本来源包汇总 2026-04-25 放入 `raw/` 的 DJI Cloud API Markdown 文档。这些
 文档覆盖产品模型、架构、协议、支持设备、安全要求、版本发布记录、DJI Pilot 2
-功能集、DJI Dock 功能集和调试途径。
+功能集、DJI Dock 功能集、WPML 航线文件格式标准和调试途径。
 
 ## 长期要点
 
@@ -64,6 +68,8 @@ source_paths:
 - [[Concepts/Dock Feature Sets|机场功能集]] 汇总 Dock 侧能力，例如机场上云、
   设备管理、航线任务、DRC、媒体上传、直播、AI 目标识别、HMS、固件升级、远程日志、
   远程调试、自定义飞行区和蛙跳任务。
+- [[Concepts/WPML Wayline Format|WPML 航线文件格式标准]] 将航线作为 KMZ
+  归档资产，核心文件包括 `template.kml`、`waylines.wpml` 和 `res` 资源目录。
 - [[Concepts/DJI Cloud API Debugging|DJI Cloud API 调试]] 汇总 MQTTX、Pilot
   Webview 调试、vConsole 和日志导出等排障入口。
 - [[Concepts/Flight Safety Requirements|飞行安全要求]] 应被视为生产级云端集成的
@@ -110,6 +116,10 @@ source_paths:
 | `raw/机场功能集-设备管理.md` | 机场设备拓扑、属性上报和云端属性设置。 |
 | `raw/机场功能集-远程日志.md` | 机场和飞行器远程日志列表获取、选中上传、取消和对象存储诊断流程。 |
 | `raw/机场功能集-远程调试.md` | 用于无人值守排障的远程命令和任务执行。 |
+| `raw/航线文件格式标准-总体介绍.md` | WPML 的定位、KMZ 包结构、模板文件、执行文件、资源目录和旧航线转换注意事项。 |
+| `raw/航线文件格式标准-共用元素信息.md` | `template.kml` 与 `waylines.wpml` 共用的飞行器、负载、航点偏航、转弯和动作元素。 |
+| `raw/航线文件格式标准-template.kmls说明.md` | `template.kml` 模板文件结构、任务配置、航点飞行、建图航拍、倾斜摄影和航带飞行模板字段。 |
+| `raw/航线文件格式标准-wayline.wpml说明.md` | `waylines.wpml` 执行文件结构、任务配置、可执行航线 Folder、执行高度和航点字段。 |
 | `raw/调试途径-MQTT调试工具.md` | 使用 MQTTX 作为跨平台 MQTT 客户端进行调试。 |
 | `raw/调试途径-Pilot Webview调试.md` | 使用 Chrome DevTools、vConsole 或 vConsole Webpack 插件调试 Pilot Webview。 |
 | `raw/调试途径-Pilot日志导出.md` | 飞行器、遥控器、DJI Pilot 2 和机场日志导出，以及录屏截屏辅助定位。 |
@@ -118,3 +128,4 @@ source_paths:
 
 - `raw/README.md` 是本地仓库说明。
 - `raw/.obsidian/` 是编辑器状态，不是领域知识。
+- `raw/.DS_Store` 是系统元数据，不是领域知识。
